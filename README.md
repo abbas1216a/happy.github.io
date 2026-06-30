@@ -17,9 +17,9 @@ This folder contains a special birthday greeting page built with HTML, CSS, and 
 
 If you publish this repository with GitHub Pages, the birthday page is available at:
 
-`https://<USERNAME>.github.io/<REPO_NAME>/happy-birthday/`
+`https://abbas1216a.github.io/happy.github.io/happy-birthday/`
 
-Replace `<USERNAME>` and `<REPO_NAME>` with your GitHub username and repository name.
+Replace `abbas1216` and `happy.github` with your GitHub username and repository name.
 
 ## Notes
 
